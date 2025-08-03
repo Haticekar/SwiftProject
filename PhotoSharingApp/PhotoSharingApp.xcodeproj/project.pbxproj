@@ -1,0 +1,786 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F7CDB92935C4A25DA3A788E /* Pods_PhotoSharingApp_PhotoSharingAppUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3CC6D99F7DB9235B50445B3A /* Pods_PhotoSharingApp_PhotoSharingAppUITests.framework */; };
+		24D58DCB0D289145F1404590 /* Pods_PhotoSharingAppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D311F536DD95B5D4510BDC4 /* Pods_PhotoSharingAppTests.framework */; };
+		8055DC4222410698D8399A61 /* Pods_PhotoSharingApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B5D020FCF6AB61B4D66C6A5 /* Pods_PhotoSharingApp.framework */; };
+		F4675BAB2CBE84870063B6E2 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4675BAA2CBE84870063B6E2 /* Post.swift */; };
+		F48A02832CBD122F0021B330 /* FeedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F48A02822CBD122F0021B330 /* FeedViewController.swift */; };
+		F48A02852CBD124B0021B330 /* UploadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F48A02842CBD124B0021B330 /* UploadViewController.swift */; };
+		F48A02872CBD12610021B330 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F48A02862CBD12610021B330 /* SettingsViewController.swift */; };
+		F48A02892CBD51590021B330 /* FeedCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F48A02882CBD51590021B330 /* FeedCell.swift */; };
+		F499D6032CBD0DDC00DA45ED /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6022CBD0DDC00DA45ED /* AppDelegate.swift */; };
+		F499D6052CBD0DDC00DA45ED /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6042CBD0DDC00DA45ED /* SceneDelegate.swift */; };
+		F499D6072CBD0DDC00DA45ED /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6062CBD0DDC00DA45ED /* ViewController.swift */; };
+		F499D60A2CBD0DDC00DA45ED /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F499D6092CBD0DDC00DA45ED /* Base */; };
+		F499D60C2CBD0DDD00DA45ED /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F499D60B2CBD0DDD00DA45ED /* Assets.xcassets */; };
+		F499D60F2CBD0DDD00DA45ED /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F499D60E2CBD0DDD00DA45ED /* Base */; };
+		F499D61A2CBD0DDE00DA45ED /* PhotoSharingAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6192CBD0DDE00DA45ED /* PhotoSharingAppTests.swift */; };
+		F499D6242CBD0DDE00DA45ED /* PhotoSharingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6232CBD0DDE00DA45ED /* PhotoSharingAppUITests.swift */; };
+		F499D6262CBD0DDE00DA45ED /* PhotoSharingAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499D6252CBD0DDE00DA45ED /* PhotoSharingAppUITestsLaunchTests.swift */; };
+		F499D6332CBD0E3C00DA45ED /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F499D6322CBD0E3C00DA45ED /* GoogleService-Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F499D6162CBD0DDE00DA45ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F499D5F72CBD0DDC00DA45ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F499D5FE2CBD0DDC00DA45ED;
+			remoteInfo = PhotoSharingApp;
+		};
+		F499D6202CBD0DDE00DA45ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F499D5F72CBD0DDC00DA45ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F499D5FE2CBD0DDC00DA45ED;
+			remoteInfo = PhotoSharingApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1B5D020FCF6AB61B4D66C6A5 /* Pods_PhotoSharingApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PhotoSharingApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CC6D99F7DB9235B50445B3A /* Pods_PhotoSharingApp_PhotoSharingAppUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PhotoSharingApp_PhotoSharingAppUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D311F536DD95B5D4510BDC4 /* Pods_PhotoSharingAppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PhotoSharingAppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EE1BABCA72C8B524A1563BF /* Pods-PhotoSharingAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingAppTests.debug.xcconfig"; path = "Target Support Files/Pods-PhotoSharingAppTests/Pods-PhotoSharingAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		680C28814B08916A351CE644 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingApp-PhotoSharingAppUITests.release.xcconfig"; path = "Target Support Files/Pods-PhotoSharingApp-PhotoSharingAppUITests/Pods-PhotoSharingApp-PhotoSharingAppUITests.release.xcconfig"; sourceTree = "<group>"; };
+		76CE1693B9210FF13AB58664 /* Pods-PhotoSharingAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingAppTests.release.xcconfig"; path = "Target Support Files/Pods-PhotoSharingAppTests/Pods-PhotoSharingAppTests.release.xcconfig"; sourceTree = "<group>"; };
+		8644A6CB403875F2FC43DA76 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingApp-PhotoSharingAppUITests.debug.xcconfig"; path = "Target Support Files/Pods-PhotoSharingApp-PhotoSharingAppUITests/Pods-PhotoSharingApp-PhotoSharingAppUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		9F7691EE1E6EB972A8C402A7 /* Pods-PhotoSharingApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingApp.debug.xcconfig"; path = "Target Support Files/Pods-PhotoSharingApp/Pods-PhotoSharingApp.debug.xcconfig"; sourceTree = "<group>"; };
+		B486A57D72745BD5533D324D /* Pods-PhotoSharingApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoSharingApp.release.xcconfig"; path = "Target Support Files/Pods-PhotoSharingApp/Pods-PhotoSharingApp.release.xcconfig"; sourceTree = "<group>"; };
+		F4675BAA2CBE84870063B6E2 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		F48A02822CBD122F0021B330 /* FeedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewController.swift; sourceTree = "<group>"; };
+		F48A02842CBD124B0021B330 /* UploadViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadViewController.swift; sourceTree = "<group>"; };
+		F48A02862CBD12610021B330 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		F48A02882CBD51590021B330 /* FeedCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedCell.swift; sourceTree = "<group>"; };
+		F499D5FF2CBD0DDC00DA45ED /* PhotoSharingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoSharingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F499D6022CBD0DDC00DA45ED /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F499D6042CBD0DDC00DA45ED /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F499D6062CBD0DDC00DA45ED /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F499D6092CBD0DDC00DA45ED /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F499D60B2CBD0DDD00DA45ED /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F499D60E2CBD0DDD00DA45ED /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F499D6102CBD0DDD00DA45ED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F499D6152CBD0DDE00DA45ED /* PhotoSharingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoSharingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F499D6192CBD0DDE00DA45ED /* PhotoSharingAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSharingAppTests.swift; sourceTree = "<group>"; };
+		F499D61F2CBD0DDE00DA45ED /* PhotoSharingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoSharingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F499D6232CBD0DDE00DA45ED /* PhotoSharingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSharingAppUITests.swift; sourceTree = "<group>"; };
+		F499D6252CBD0DDE00DA45ED /* PhotoSharingAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSharingAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F499D6322CBD0E3C00DA45ED /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F499D5FC2CBD0DDC00DA45ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8055DC4222410698D8399A61 /* Pods_PhotoSharingApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D6122CBD0DDE00DA45ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24D58DCB0D289145F1404590 /* Pods_PhotoSharingAppTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D61C2CBD0DDE00DA45ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F7CDB92935C4A25DA3A788E /* Pods_PhotoSharingApp_PhotoSharingAppUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4D1C012430E89211B6E79B78 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1B5D020FCF6AB61B4D66C6A5 /* Pods_PhotoSharingApp.framework */,
+				3CC6D99F7DB9235B50445B3A /* Pods_PhotoSharingApp_PhotoSharingAppUITests.framework */,
+				3D311F536DD95B5D4510BDC4 /* Pods_PhotoSharingAppTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CC1297ACED550BB86E4B06D8 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9F7691EE1E6EB972A8C402A7 /* Pods-PhotoSharingApp.debug.xcconfig */,
+				B486A57D72745BD5533D324D /* Pods-PhotoSharingApp.release.xcconfig */,
+				8644A6CB403875F2FC43DA76 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.debug.xcconfig */,
+				680C28814B08916A351CE644 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.release.xcconfig */,
+				5EE1BABCA72C8B524A1563BF /* Pods-PhotoSharingAppTests.debug.xcconfig */,
+				76CE1693B9210FF13AB58664 /* Pods-PhotoSharingAppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F499D5F62CBD0DDC00DA45ED = {
+			isa = PBXGroup;
+			children = (
+				F499D6012CBD0DDC00DA45ED /* PhotoSharingApp */,
+				F499D6182CBD0DDE00DA45ED /* PhotoSharingAppTests */,
+				F499D6222CBD0DDE00DA45ED /* PhotoSharingAppUITests */,
+				F499D6002CBD0DDC00DA45ED /* Products */,
+				CC1297ACED550BB86E4B06D8 /* Pods */,
+				4D1C012430E89211B6E79B78 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F499D6002CBD0DDC00DA45ED /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F499D5FF2CBD0DDC00DA45ED /* PhotoSharingApp.app */,
+				F499D6152CBD0DDE00DA45ED /* PhotoSharingAppTests.xctest */,
+				F499D61F2CBD0DDE00DA45ED /* PhotoSharingAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F499D6012CBD0DDC00DA45ED /* PhotoSharingApp */ = {
+			isa = PBXGroup;
+			children = (
+				F499D6022CBD0DDC00DA45ED /* AppDelegate.swift */,
+				F499D6042CBD0DDC00DA45ED /* SceneDelegate.swift */,
+				F499D6062CBD0DDC00DA45ED /* ViewController.swift */,
+				F48A02822CBD122F0021B330 /* FeedViewController.swift */,
+				F48A02842CBD124B0021B330 /* UploadViewController.swift */,
+				F48A02862CBD12610021B330 /* SettingsViewController.swift */,
+				F48A02882CBD51590021B330 /* FeedCell.swift */,
+				F4675BAA2CBE84870063B6E2 /* Post.swift */,
+				F499D6082CBD0DDC00DA45ED /* Main.storyboard */,
+				F499D60B2CBD0DDD00DA45ED /* Assets.xcassets */,
+				F499D60D2CBD0DDD00DA45ED /* LaunchScreen.storyboard */,
+				F499D6102CBD0DDD00DA45ED /* Info.plist */,
+				F499D6322CBD0E3C00DA45ED /* GoogleService-Info.plist */,
+			);
+			path = PhotoSharingApp;
+			sourceTree = "<group>";
+		};
+		F499D6182CBD0DDE00DA45ED /* PhotoSharingAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				F499D6192CBD0DDE00DA45ED /* PhotoSharingAppTests.swift */,
+			);
+			path = PhotoSharingAppTests;
+			sourceTree = "<group>";
+		};
+		F499D6222CBD0DDE00DA45ED /* PhotoSharingAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F499D6232CBD0DDE00DA45ED /* PhotoSharingAppUITests.swift */,
+				F499D6252CBD0DDE00DA45ED /* PhotoSharingAppUITestsLaunchTests.swift */,
+			);
+			path = PhotoSharingAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F499D5FE2CBD0DDC00DA45ED /* PhotoSharingApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F499D6292CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingApp" */;
+			buildPhases = (
+				1046A0FEBCC4C37D59F9395D /* [CP] Check Pods Manifest.lock */,
+				F499D5FB2CBD0DDC00DA45ED /* Sources */,
+				F499D5FC2CBD0DDC00DA45ED /* Frameworks */,
+				F499D5FD2CBD0DDC00DA45ED /* Resources */,
+				ADC4DC4029B28B5ABF6DAF20 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoSharingApp;
+			productName = PhotoSharingApp;
+			productReference = F499D5FF2CBD0DDC00DA45ED /* PhotoSharingApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F499D6142CBD0DDE00DA45ED /* PhotoSharingAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F499D62C2CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingAppTests" */;
+			buildPhases = (
+				60F7BCC838281DAE0868EFEF /* [CP] Check Pods Manifest.lock */,
+				F499D6112CBD0DDE00DA45ED /* Sources */,
+				F499D6122CBD0DDE00DA45ED /* Frameworks */,
+				F499D6132CBD0DDE00DA45ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F499D6172CBD0DDE00DA45ED /* PBXTargetDependency */,
+			);
+			name = PhotoSharingAppTests;
+			productName = PhotoSharingAppTests;
+			productReference = F499D6152CBD0DDE00DA45ED /* PhotoSharingAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F499D61E2CBD0DDE00DA45ED /* PhotoSharingAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F499D62F2CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingAppUITests" */;
+			buildPhases = (
+				10C910EB79FC1B1289EA4FA7 /* [CP] Check Pods Manifest.lock */,
+				F499D61B2CBD0DDE00DA45ED /* Sources */,
+				F499D61C2CBD0DDE00DA45ED /* Frameworks */,
+				F499D61D2CBD0DDE00DA45ED /* Resources */,
+				50B89980A6FAE26D786E389C /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F499D6212CBD0DDE00DA45ED /* PBXTargetDependency */,
+			);
+			name = PhotoSharingAppUITests;
+			productName = PhotoSharingAppUITests;
+			productReference = F499D61F2CBD0DDE00DA45ED /* PhotoSharingAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F499D5F72CBD0DDC00DA45ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F499D5FE2CBD0DDC00DA45ED = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F499D6142CBD0DDE00DA45ED = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F499D5FE2CBD0DDC00DA45ED;
+					};
+					F499D61E2CBD0DDE00DA45ED = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F499D5FE2CBD0DDC00DA45ED;
+					};
+				};
+			};
+			buildConfigurationList = F499D5FA2CBD0DDC00DA45ED /* Build configuration list for PBXProject "PhotoSharingApp" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F499D5F62CBD0DDC00DA45ED;
+			productRefGroup = F499D6002CBD0DDC00DA45ED /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F499D5FE2CBD0DDC00DA45ED /* PhotoSharingApp */,
+				F499D6142CBD0DDE00DA45ED /* PhotoSharingAppTests */,
+				F499D61E2CBD0DDE00DA45ED /* PhotoSharingAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F499D5FD2CBD0DDC00DA45ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F499D60C2CBD0DDD00DA45ED /* Assets.xcassets in Resources */,
+				F499D6332CBD0E3C00DA45ED /* GoogleService-Info.plist in Resources */,
+				F499D60F2CBD0DDD00DA45ED /* Base in Resources */,
+				F499D60A2CBD0DDC00DA45ED /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D6132CBD0DDE00DA45ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D61D2CBD0DDE00DA45ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1046A0FEBCC4C37D59F9395D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PhotoSharingApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		10C910EB79FC1B1289EA4FA7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PhotoSharingApp-PhotoSharingAppUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		50B89980A6FAE26D786E389C /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp-PhotoSharingAppUITests/Pods-PhotoSharingApp-PhotoSharingAppUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp-PhotoSharingAppUITests/Pods-PhotoSharingApp-PhotoSharingAppUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp-PhotoSharingAppUITests/Pods-PhotoSharingApp-PhotoSharingAppUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		60F7BCC838281DAE0868EFEF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PhotoSharingAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ADC4DC4029B28B5ABF6DAF20 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp/Pods-PhotoSharingApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp/Pods-PhotoSharingApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PhotoSharingApp/Pods-PhotoSharingApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F499D5FB2CBD0DDC00DA45ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F48A02892CBD51590021B330 /* FeedCell.swift in Sources */,
+				F499D6072CBD0DDC00DA45ED /* ViewController.swift in Sources */,
+				F48A02852CBD124B0021B330 /* UploadViewController.swift in Sources */,
+				F4675BAB2CBE84870063B6E2 /* Post.swift in Sources */,
+				F499D6032CBD0DDC00DA45ED /* AppDelegate.swift in Sources */,
+				F48A02832CBD122F0021B330 /* FeedViewController.swift in Sources */,
+				F499D6052CBD0DDC00DA45ED /* SceneDelegate.swift in Sources */,
+				F48A02872CBD12610021B330 /* SettingsViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D6112CBD0DDE00DA45ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F499D61A2CBD0DDE00DA45ED /* PhotoSharingAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F499D61B2CBD0DDE00DA45ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F499D6262CBD0DDE00DA45ED /* PhotoSharingAppUITestsLaunchTests.swift in Sources */,
+				F499D6242CBD0DDE00DA45ED /* PhotoSharingAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F499D6172CBD0DDE00DA45ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F499D5FE2CBD0DDC00DA45ED /* PhotoSharingApp */;
+			targetProxy = F499D6162CBD0DDE00DA45ED /* PBXContainerItemProxy */;
+		};
+		F499D6212CBD0DDE00DA45ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F499D5FE2CBD0DDC00DA45ED /* PhotoSharingApp */;
+			targetProxy = F499D6202CBD0DDE00DA45ED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F499D6082CBD0DDC00DA45ED /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F499D6092CBD0DDC00DA45ED /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		F499D60D2CBD0DDD00DA45ED /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F499D60E2CBD0DDD00DA45ED /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F499D6272CBD0DDE00DA45ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F499D6282CBD0DDE00DA45ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F499D62A2CBD0DDE00DA45ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F7691EE1E6EB972A8C402A7 /* Pods-PhotoSharingApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoSharingApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F499D62B2CBD0DDE00DA45ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B486A57D72745BD5533D324D /* Pods-PhotoSharingApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoSharingApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F499D62D2CBD0DDE00DA45ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5EE1BABCA72C8B524A1563BF /* Pods-PhotoSharingAppTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoSharingApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhotoSharingApp";
+			};
+			name = Debug;
+		};
+		F499D62E2CBD0DDE00DA45ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 76CE1693B9210FF13AB58664 /* Pods-PhotoSharingAppTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoSharingApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhotoSharingApp";
+			};
+			name = Release;
+		};
+		F499D6302CBD0DDE00DA45ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8644A6CB403875F2FC43DA76 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhotoSharingApp;
+			};
+			name = Debug;
+		};
+		F499D6312CBD0DDE00DA45ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 680C28814B08916A351CE644 /* Pods-PhotoSharingApp-PhotoSharingAppUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.PhotoSharingAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhotoSharingApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F499D5FA2CBD0DDC00DA45ED /* Build configuration list for PBXProject "PhotoSharingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F499D6272CBD0DDE00DA45ED /* Debug */,
+				F499D6282CBD0DDE00DA45ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F499D6292CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F499D62A2CBD0DDE00DA45ED /* Debug */,
+				F499D62B2CBD0DDE00DA45ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F499D62C2CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F499D62D2CBD0DDE00DA45ED /* Debug */,
+				F499D62E2CBD0DDE00DA45ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F499D62F2CBD0DDE00DA45ED /* Build configuration list for PBXNativeTarget "PhotoSharingAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F499D6302CBD0DDE00DA45ED /* Debug */,
+				F499D6312CBD0DDE00DA45ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F499D5F72CBD0DDC00DA45ED /* Project object */;
+}

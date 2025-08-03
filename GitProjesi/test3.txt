@@ -1,0 +1,1 @@
+Test3 dosyasını oluşturduk ve ilk defa çalıştırıyoruz.

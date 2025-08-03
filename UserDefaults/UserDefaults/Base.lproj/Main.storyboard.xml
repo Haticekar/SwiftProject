@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23090" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23079"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="UserDefaults" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Notunuzu Yazınız: " textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="dcx-Yg-sX9">
+                                <rect key="frame" x="41" y="145" width="310" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ne Zaman Yapılmalı: " textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="bVj-f4-iJt">
+                                <rect key="frame" x="41" y="207" width="310" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uCE-JR-gge">
+                                <rect key="frame" x="52" y="373" width="105" height="75"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="105" id="MKJ-1x-PNy"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Kaydet"/>
+                                <connections>
+                                    <action selector="kaydetClick:" destination="BYZ-38-t0r" eventType="touchUpInside" id="MrF-cf-IXi"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pUL-qx-g7U">
+                                <rect key="frame" x="225" y="373" width="105" height="75"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Sil"/>
+                                <connections>
+                                    <action selector="silClick:" destination="BYZ-38-t0r" eventType="touchUpInside" id="mgm-az-gvL"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Yapılacak İş:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vSQ-cg-IfK">
+                                <rect key="frame" x="52" y="512" width="299" height="41"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="41" id="B9r-q4-MaY"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Yapılacak Zaman: " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TLa-tD-dJb">
+                                <rect key="frame" x="52" y="571" width="299" height="41"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vSQ-cg-IfK" firstAttribute="top" secondItem="uCE-JR-gge" secondAttribute="bottom" constant="64" id="21G-c8-Olc"/>
+                            <constraint firstItem="dcx-Yg-sX9" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="86" id="9F2-Xx-juz"/>
+                            <constraint firstItem="vSQ-cg-IfK" firstAttribute="trailing" secondItem="TLa-tD-dJb" secondAttribute="trailing" id="AB0-Qg-YDz"/>
+                            <constraint firstItem="vSQ-cg-IfK" firstAttribute="leading" secondItem="TLa-tD-dJb" secondAttribute="leading" id="AZu-NN-BR3"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="pUL-qx-g7U" secondAttribute="trailing" constant="63" id="BBr-dR-mUq"/>
+                            <constraint firstItem="bVj-f4-iJt" firstAttribute="top" secondItem="dcx-Yg-sX9" secondAttribute="bottom" constant="28" id="HaW-S3-7sn"/>
+                            <constraint firstItem="uCE-JR-gge" firstAttribute="leading" secondItem="vSQ-cg-IfK" secondAttribute="leading" id="Jh7-EE-TzF"/>
+                            <constraint firstItem="uCE-JR-gge" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="52" id="LIC-Dk-mdY"/>
+                            <constraint firstItem="dcx-Yg-sX9" firstAttribute="leading" secondItem="bVj-f4-iJt" secondAttribute="leading" id="Ouh-R3-BD0"/>
+                            <constraint firstItem="bVj-f4-iJt" firstAttribute="trailing" secondItem="vSQ-cg-IfK" secondAttribute="trailing" id="PwZ-m5-fYq"/>
+                            <constraint firstItem="TLa-tD-dJb" firstAttribute="top" secondItem="vSQ-cg-IfK" secondAttribute="bottom" constant="18" id="RJn-fP-Dy6"/>
+                            <constraint firstItem="uCE-JR-gge" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="373" id="ghy-p0-g4j"/>
+                            <constraint firstItem="dcx-Yg-sX9" firstAttribute="trailing" secondItem="bVj-f4-iJt" secondAttribute="trailing" id="h4F-6v-vOq"/>
+                            <constraint firstItem="dcx-Yg-sX9" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="41" id="j2r-vB-gOT"/>
+                            <constraint firstItem="dcx-Yg-sX9" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="nAr-KG-4Lv"/>
+                            <constraint firstItem="pUL-qx-g7U" firstAttribute="leading" secondItem="uCE-JR-gge" secondAttribute="trailing" constant="68" id="pnZ-rU-pgw"/>
+                            <constraint firstItem="uCE-JR-gge" firstAttribute="baseline" secondItem="pUL-qx-g7U" secondAttribute="baseline" id="rRD-AI-jCd"/>
+                            <constraint firstItem="pUL-qx-g7U" firstAttribute="baseline" secondItem="uCE-JR-gge" secondAttribute="firstBaseline" id="rRL-CJ-pFb"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="TLa-tD-dJb" secondAttribute="bottom" constant="206" id="yVi-hL-eub"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="notLabel" destination="vSQ-cg-IfK" id="AxD-A2-frJ"/>
+                        <outlet property="notTextField" destination="dcx-Yg-sX9" id="47f-2x-GxG"/>
+                        <outlet property="zamanLabel" destination="TLa-tD-dJb" id="kFP-7b-OBs"/>
+                        <outlet property="zamanTextField" destination="bVj-f4-iJt" id="6Jn-MS-5Gh"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="32.824427480916029" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F4A18BCB2CC2A6CC001D751E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BCA2CC2A6CC001D751E /* AppDelegate.swift */; };
+		F4A18BCD2CC2A6CC001D751E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BCC2CC2A6CC001D751E /* SceneDelegate.swift */; };
+		F4A18BCF2CC2A6CC001D751E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BCE2CC2A6CC001D751E /* ViewController.swift */; };
+		F4A18BD22CC2A6CC001D751E /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F4A18BD12CC2A6CC001D751E /* Base */; };
+		F4A18BD42CC2A6CD001D751E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4A18BD32CC2A6CD001D751E /* Assets.xcassets */; };
+		F4A18BD72CC2A6CD001D751E /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F4A18BD62CC2A6CD001D751E /* Base */; };
+		F4A18BE22CC2A6CD001D751E /* TableViewProjectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BE12CC2A6CD001D751E /* TableViewProjectTests.swift */; };
+		F4A18BEC2CC2A6CE001D751E /* TableViewProjectUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BEB2CC2A6CE001D751E /* TableViewProjectUITests.swift */; };
+		F4A18BEE2CC2A6CE001D751E /* TableViewProjectUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A18BED2CC2A6CE001D751E /* TableViewProjectUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F4A18BDE2CC2A6CD001D751E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4A18BBF2CC2A6CC001D751E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4A18BC62CC2A6CC001D751E;
+			remoteInfo = TableViewProject;
+		};
+		F4A18BE82CC2A6CE001D751E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4A18BBF2CC2A6CC001D751E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4A18BC62CC2A6CC001D751E;
+			remoteInfo = TableViewProject;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F4A18BC72CC2A6CC001D751E /* TableViewProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TableViewProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4A18BCA2CC2A6CC001D751E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F4A18BCC2CC2A6CC001D751E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F4A18BCE2CC2A6CC001D751E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F4A18BD12CC2A6CC001D751E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F4A18BD32CC2A6CD001D751E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F4A18BD62CC2A6CD001D751E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F4A18BD82CC2A6CD001D751E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4A18BDD2CC2A6CD001D751E /* TableViewProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TableViewProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4A18BE12CC2A6CD001D751E /* TableViewProjectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewProjectTests.swift; sourceTree = "<group>"; };
+		F4A18BE72CC2A6CE001D751E /* TableViewProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TableViewProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4A18BEB2CC2A6CE001D751E /* TableViewProjectUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewProjectUITests.swift; sourceTree = "<group>"; };
+		F4A18BED2CC2A6CE001D751E /* TableViewProjectUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewProjectUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4A18BC42CC2A6CC001D751E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BDA2CC2A6CD001D751E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BE42CC2A6CE001D751E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F4A18BBE2CC2A6CC001D751E = {
+			isa = PBXGroup;
+			children = (
+				F4A18BC92CC2A6CC001D751E /* TableViewProject */,
+				F4A18BE02CC2A6CD001D751E /* TableViewProjectTests */,
+				F4A18BEA2CC2A6CE001D751E /* TableViewProjectUITests */,
+				F4A18BC82CC2A6CC001D751E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F4A18BC82CC2A6CC001D751E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4A18BC72CC2A6CC001D751E /* TableViewProject.app */,
+				F4A18BDD2CC2A6CD001D751E /* TableViewProjectTests.xctest */,
+				F4A18BE72CC2A6CE001D751E /* TableViewProjectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F4A18BC92CC2A6CC001D751E /* TableViewProject */ = {
+			isa = PBXGroup;
+			children = (
+				F4A18BCA2CC2A6CC001D751E /* AppDelegate.swift */,
+				F4A18BCC2CC2A6CC001D751E /* SceneDelegate.swift */,
+				F4A18BCE2CC2A6CC001D751E /* ViewController.swift */,
+				F4A18BD02CC2A6CC001D751E /* Main.storyboard */,
+				F4A18BD32CC2A6CD001D751E /* Assets.xcassets */,
+				F4A18BD52CC2A6CD001D751E /* LaunchScreen.storyboard */,
+				F4A18BD82CC2A6CD001D751E /* Info.plist */,
+			);
+			path = TableViewProject;
+			sourceTree = "<group>";
+		};
+		F4A18BE02CC2A6CD001D751E /* TableViewProjectTests */ = {
+			isa = PBXGroup;
+			children = (
+				F4A18BE12CC2A6CD001D751E /* TableViewProjectTests.swift */,
+			);
+			path = TableViewProjectTests;
+			sourceTree = "<group>";
+		};
+		F4A18BEA2CC2A6CE001D751E /* TableViewProjectUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F4A18BEB2CC2A6CE001D751E /* TableViewProjectUITests.swift */,
+				F4A18BED2CC2A6CE001D751E /* TableViewProjectUITestsLaunchTests.swift */,
+			);
+			path = TableViewProjectUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4A18BC62CC2A6CC001D751E /* TableViewProject */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4A18BF12CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProject" */;
+			buildPhases = (
+				F4A18BC32CC2A6CC001D751E /* Sources */,
+				F4A18BC42CC2A6CC001D751E /* Frameworks */,
+				F4A18BC52CC2A6CC001D751E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TableViewProject;
+			productName = TableViewProject;
+			productReference = F4A18BC72CC2A6CC001D751E /* TableViewProject.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F4A18BDC2CC2A6CD001D751E /* TableViewProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4A18BF42CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProjectTests" */;
+			buildPhases = (
+				F4A18BD92CC2A6CD001D751E /* Sources */,
+				F4A18BDA2CC2A6CD001D751E /* Frameworks */,
+				F4A18BDB2CC2A6CD001D751E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4A18BDF2CC2A6CD001D751E /* PBXTargetDependency */,
+			);
+			name = TableViewProjectTests;
+			productName = TableViewProjectTests;
+			productReference = F4A18BDD2CC2A6CD001D751E /* TableViewProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F4A18BE62CC2A6CE001D751E /* TableViewProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4A18BF72CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProjectUITests" */;
+			buildPhases = (
+				F4A18BE32CC2A6CE001D751E /* Sources */,
+				F4A18BE42CC2A6CE001D751E /* Frameworks */,
+				F4A18BE52CC2A6CE001D751E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4A18BE92CC2A6CE001D751E /* PBXTargetDependency */,
+			);
+			name = TableViewProjectUITests;
+			productName = TableViewProjectUITests;
+			productReference = F4A18BE72CC2A6CE001D751E /* TableViewProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4A18BBF2CC2A6CC001D751E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F4A18BC62CC2A6CC001D751E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F4A18BDC2CC2A6CD001D751E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F4A18BC62CC2A6CC001D751E;
+					};
+					F4A18BE62CC2A6CE001D751E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F4A18BC62CC2A6CC001D751E;
+					};
+				};
+			};
+			buildConfigurationList = F4A18BC22CC2A6CC001D751E /* Build configuration list for PBXProject "TableViewProject" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F4A18BBE2CC2A6CC001D751E;
+			productRefGroup = F4A18BC82CC2A6CC001D751E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4A18BC62CC2A6CC001D751E /* TableViewProject */,
+				F4A18BDC2CC2A6CD001D751E /* TableViewProjectTests */,
+				F4A18BE62CC2A6CE001D751E /* TableViewProjectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4A18BC52CC2A6CC001D751E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4A18BD42CC2A6CD001D751E /* Assets.xcassets in Resources */,
+				F4A18BD72CC2A6CD001D751E /* Base in Resources */,
+				F4A18BD22CC2A6CC001D751E /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BDB2CC2A6CD001D751E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BE52CC2A6CE001D751E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4A18BC32CC2A6CC001D751E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4A18BCF2CC2A6CC001D751E /* ViewController.swift in Sources */,
+				F4A18BCB2CC2A6CC001D751E /* AppDelegate.swift in Sources */,
+				F4A18BCD2CC2A6CC001D751E /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BD92CC2A6CD001D751E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4A18BE22CC2A6CD001D751E /* TableViewProjectTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A18BE32CC2A6CE001D751E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4A18BEE2CC2A6CE001D751E /* TableViewProjectUITestsLaunchTests.swift in Sources */,
+				F4A18BEC2CC2A6CE001D751E /* TableViewProjectUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F4A18BDF2CC2A6CD001D751E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4A18BC62CC2A6CC001D751E /* TableViewProject */;
+			targetProxy = F4A18BDE2CC2A6CD001D751E /* PBXContainerItemProxy */;
+		};
+		F4A18BE92CC2A6CE001D751E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4A18BC62CC2A6CC001D751E /* TableViewProject */;
+			targetProxy = F4A18BE82CC2A6CE001D751E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F4A18BD02CC2A6CC001D751E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F4A18BD12CC2A6CC001D751E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		F4A18BD52CC2A6CD001D751E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F4A18BD62CC2A6CD001D751E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F4A18BEF2CC2A6CE001D751E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F4A18BF02CC2A6CE001D751E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F4A18BF22CC2A6CE001D751E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TableViewProject/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4A18BF32CC2A6CE001D751E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TableViewProject/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F4A18BF52CC2A6CE001D751E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TableViewProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TableViewProject";
+			};
+			name = Debug;
+		};
+		F4A18BF62CC2A6CE001D751E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TableViewProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TableViewProject";
+			};
+			name = Release;
+		};
+		F4A18BF82CC2A6CE001D751E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TableViewProject;
+			};
+			name = Debug;
+		};
+		F4A18BF92CC2A6CE001D751E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.TableViewProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TableViewProject;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F4A18BC22CC2A6CC001D751E /* Build configuration list for PBXProject "TableViewProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A18BEF2CC2A6CE001D751E /* Debug */,
+				F4A18BF02CC2A6CE001D751E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4A18BF12CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A18BF22CC2A6CE001D751E /* Debug */,
+				F4A18BF32CC2A6CE001D751E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4A18BF42CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A18BF52CC2A6CE001D751E /* Debug */,
+				F4A18BF62CC2A6CE001D751E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4A18BF72CC2A6CE001D751E /* Build configuration list for PBXNativeTarget "TableViewProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A18BF82CC2A6CE001D751E /* Debug */,
+				F4A18BF92CC2A6CE001D751E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F4A18BBF2CC2A6CC001D751E /* Project object */;
+}

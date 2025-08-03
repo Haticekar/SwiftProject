@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23090" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="JLj-Tx-fr4">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23079"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="ViewControllerProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Birinci ViewController" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Gl9-7i-ZWX">
+                                <rect key="frame" x="67" y="119" width="259" height="60"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="60" id="Ot3-HN-FMk"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="xfd-wg-8o5">
+                                <rect key="frame" x="58" y="224" width="276" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HEL-aM-EpY">
+                                <rect key="frame" x="126" y="304" width="141" height="77"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="77" id="K28-IM-f3e"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Kontrol Et"/>
+                                <connections>
+                                    <action selector="kontrolEtTiklandi:" destination="BYZ-38-t0r" eventType="touchUpInside" id="M0F-8q-Gym"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="txz-hB-8He">
+                                <rect key="frame" x="126" y="485" width="135" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="zSg-0y-xnt"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Ikinci VC Git"/>
+                                <connections>
+                                    <segue destination="cj2-Kn-Yyc" kind="show" id="j1Q-tc-tSe"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="HEL-aM-EpY" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="126" id="3Bb-jD-Aly"/>
+                            <constraint firstItem="xfd-wg-8o5" firstAttribute="centerX" secondItem="HEL-aM-EpY" secondAttribute="centerX" id="CLh-Zd-hu3"/>
+                            <constraint firstItem="Gl9-7i-ZWX" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="MSD-wA-iWW"/>
+                            <constraint firstItem="HEL-aM-EpY" firstAttribute="top" secondItem="xfd-wg-8o5" secondAttribute="bottom" constant="46" id="Okv-Pn-aep"/>
+                            <constraint firstItem="Gl9-7i-ZWX" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="67" id="XVU-vl-7kU"/>
+                            <constraint firstItem="HEL-aM-EpY" firstAttribute="leading" secondItem="txz-hB-8He" secondAttribute="leading" id="c4u-4Z-pXM"/>
+                            <constraint firstItem="xfd-wg-8o5" firstAttribute="top" secondItem="Gl9-7i-ZWX" secondAttribute="bottom" constant="45" id="gAI-Ct-NYG"/>
+                            <constraint firstItem="xfd-wg-8o5" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="gLu-qo-epZ"/>
+                            <constraint firstItem="xfd-wg-8o5" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="58" id="gOQ-x6-crR"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="txz-hB-8He" secondAttribute="trailing" constant="132" id="nyW-A9-yyl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="txz-hB-8He" secondAttribute="bottom" constant="263" id="rsA-aJ-p2B"/>
+                            <constraint firstItem="Gl9-7i-ZWX" firstAttribute="centerX" secondItem="xfd-wg-8o5" secondAttribute="centerX" id="zOj-Qg-eL2"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="3gJ-ul-6Bz"/>
+                    <connections>
+                        <outlet property="birinciLabel" destination="Gl9-7i-ZWX" id="MPU-SX-gaR"/>
+                        <outlet property="textField" destination="xfd-wg-8o5" id="hJL-IH-bAh"/>
+                        <segue destination="cj2-Kn-Yyc" kind="show" identifier="toIkinciVC" id="N88-XK-KJX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1052.6717557251909" y="-27.464788732394368"/>
+        </scene>
+        <!--Ikinci View Controller-->
+        <scene sceneID="HF5-fK-uvW">
+            <objects>
+                <viewController id="cj2-Kn-Yyc" customClass="IkinciViewController" customModule="ViewControllerProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="p7r-uo-LBZ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ikinci ViewController" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KPm-SZ-AJO">
+                                <rect key="frame" x="83" y="109" width="259" height="60"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Bulunan Şifre:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zld-Fa-aAN">
+                                <rect key="frame" x="83" y="229" width="259" height="38"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="38" id="zNs-8a-ffm"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="lxj-5U-GkC"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="lxj-5U-GkC" firstAttribute="trailing" secondItem="KPm-SZ-AJO" secondAttribute="trailing" constant="51" id="57z-tA-4AA"/>
+                            <constraint firstItem="KPm-SZ-AJO" firstAttribute="trailing" secondItem="zld-Fa-aAN" secondAttribute="trailing" id="DGQ-Mb-xak"/>
+                            <constraint firstItem="KPm-SZ-AJO" firstAttribute="leading" secondItem="zld-Fa-aAN" secondAttribute="leading" id="IKH-Hv-gtz"/>
+                            <constraint firstItem="zld-Fa-aAN" firstAttribute="top" secondItem="KPm-SZ-AJO" secondAttribute="bottom" constant="60" id="J5l-7C-Xrw"/>
+                            <constraint firstItem="lxj-5U-GkC" firstAttribute="bottom" secondItem="zld-Fa-aAN" secondAttribute="bottom" constant="551" id="WoR-a7-BFL"/>
+                            <constraint firstItem="KPm-SZ-AJO" firstAttribute="leading" secondItem="lxj-5U-GkC" secondAttribute="leading" constant="83" id="XxD-e2-rS2"/>
+                            <constraint firstItem="KPm-SZ-AJO" firstAttribute="top" secondItem="lxj-5U-GkC" secondAttribute="top" constant="6" id="qLN-eB-FlJ"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="aj6-Z1-wgT"/>
+                    <connections>
+                        <outlet property="bulunanSifreLabel" destination="zld-Fa-aAN" id="33e-l5-FQB"/>
+                        <outlet property="ikinciLabel" destination="KPm-SZ-AJO" id="q8a-kR-NZ4"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2Wj-oU-naI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1791.6030534351144" y="-27.464788732394368"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="geu-4W-kkQ">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="JLj-Tx-fr4" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gS8-09-bvm">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="szP-x4-BnS"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="6uJ-5X-UHs" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="130.53435114503816" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="N88-XK-KJX"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

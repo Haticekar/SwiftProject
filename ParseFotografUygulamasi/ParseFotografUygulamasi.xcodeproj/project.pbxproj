@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B9193841A0A20495C15B5BA /* Pods_ParseFotografUygulamasiTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBAE4525C0FBDDAA45AFE295 /* Pods_ParseFotografUygulamasiTests.framework */; };
+		5C51EB666BB292500C2A125D /* Pods_ParseFotografUygulamasi.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 072D1665BA6E0BAC1D11E203 /* Pods_ParseFotografUygulamasi.framework */; };
+		AA4A5D6613FA624A89266C4E /* Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA651FCFD8591648EF601149 /* Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework */; };
+		F40F7D102CCE2952001917E4 /* FeedTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40F7D0F2CCE2952001917E4 /* FeedTableViewCell.swift */; };
+		F40F7D122CCE2A72001917E4 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40F7D112CCE2A72001917E4 /* Post.swift */; };
+		F43AE3E42CCCF0D3001A8049 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43AE3E32CCCF0D3001A8049 /* SettingsViewController.swift */; };
+		F475ACD32CCCE13A00F89BE4 /* FeedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F475ACD22CCCE13A00F89BE4 /* FeedViewController.swift */; };
+		F475ACD52CCCE14400F89BE4 /* UploadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F475ACD42CCCE14400F89BE4 /* UploadViewController.swift */; };
+		F4C9CDB42CCCD44B00F3FCCF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDB32CCCD44B00F3FCCF /* AppDelegate.swift */; };
+		F4C9CDB62CCCD44B00F3FCCF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDB52CCCD44B00F3FCCF /* SceneDelegate.swift */; };
+		F4C9CDB82CCCD44B00F3FCCF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDB72CCCD44B00F3FCCF /* ViewController.swift */; };
+		F4C9CDBB2CCCD44B00F3FCCF /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F4C9CDBA2CCCD44B00F3FCCF /* Base */; };
+		F4C9CDBD2CCCD44D00F3FCCF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4C9CDBC2CCCD44D00F3FCCF /* Assets.xcassets */; };
+		F4C9CDC02CCCD44D00F3FCCF /* Base in Resources */ = {isa = PBXBuildFile; fileRef = F4C9CDBF2CCCD44D00F3FCCF /* Base */; };
+		F4C9CDCB2CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDCA2CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.swift */; };
+		F4C9CDD52CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDD42CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.swift */; };
+		F4C9CDD72CCCD44D00F3FCCF /* ParseFotografUygulamasiUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C9CDD62CCCD44D00F3FCCF /* ParseFotografUygulamasiUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F4C9CDC72CCCD44D00F3FCCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4C9CDA82CCCD44B00F3FCCF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4C9CDAF2CCCD44B00F3FCCF;
+			remoteInfo = ParseFotografUygulamasi;
+		};
+		F4C9CDD12CCCD44D00F3FCCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4C9CDA82CCCD44B00F3FCCF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4C9CDAF2CCCD44B00F3FCCF;
+			remoteInfo = ParseFotografUygulamasi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		072D1665BA6E0BAC1D11E203 /* Pods_ParseFotografUygulamasi.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ParseFotografUygulamasi.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0E92C9CB2241993BFEA0F258 /* Pods-ParseFotografUygulamasi.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasi.release.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasi/Pods-ParseFotografUygulamasi.release.xcconfig"; sourceTree = "<group>"; };
+		28D6EF1E3BF48FFF8428D347 /* Pods-ParseFotografUygulamasiTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasiTests.release.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasiTests/Pods-ParseFotografUygulamasiTests.release.xcconfig"; sourceTree = "<group>"; };
+		5B7EBA0F053D95EC6D747683 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.debug.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		6986D293B986166A2ED3DCBB /* Pods-ParseFotografUygulamasi.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasi.debug.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasi/Pods-ParseFotografUygulamasi.debug.xcconfig"; sourceTree = "<group>"; };
+		B543698FB01D5F1F7A5D7855 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.release.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.release.xcconfig"; sourceTree = "<group>"; };
+		BBAE4525C0FBDDAA45AFE295 /* Pods_ParseFotografUygulamasiTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ParseFotografUygulamasiTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA651FCFD8591648EF601149 /* Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F302E6C42E52574BDD72F131 /* Pods-ParseFotografUygulamasiTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParseFotografUygulamasiTests.debug.xcconfig"; path = "Target Support Files/Pods-ParseFotografUygulamasiTests/Pods-ParseFotografUygulamasiTests.debug.xcconfig"; sourceTree = "<group>"; };
+		F40F7D0F2CCE2952001917E4 /* FeedTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedTableViewCell.swift; sourceTree = "<group>"; };
+		F40F7D112CCE2A72001917E4 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		F43AE3E32CCCF0D3001A8049 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		F475ACD22CCCE13A00F89BE4 /* FeedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewController.swift; sourceTree = "<group>"; };
+		F475ACD42CCCE14400F89BE4 /* UploadViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadViewController.swift; sourceTree = "<group>"; };
+		F4C9CDB02CCCD44B00F3FCCF /* ParseFotografUygulamasi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParseFotografUygulamasi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4C9CDB32CCCD44B00F3FCCF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F4C9CDB52CCCD44B00F3FCCF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F4C9CDB72CCCD44B00F3FCCF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F4C9CDBA2CCCD44B00F3FCCF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F4C9CDBC2CCCD44D00F3FCCF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F4C9CDBF2CCCD44D00F3FCCF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F4C9CDC12CCCD44D00F3FCCF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4C9CDC62CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ParseFotografUygulamasiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4C9CDCA2CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParseFotografUygulamasiTests.swift; sourceTree = "<group>"; };
+		F4C9CDD02CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ParseFotografUygulamasiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4C9CDD42CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParseFotografUygulamasiUITests.swift; sourceTree = "<group>"; };
+		F4C9CDD62CCCD44D00F3FCCF /* ParseFotografUygulamasiUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParseFotografUygulamasiUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4C9CDAD2CCCD44B00F3FCCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C51EB666BB292500C2A125D /* Pods_ParseFotografUygulamasi.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDC32CCCD44D00F3FCCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B9193841A0A20495C15B5BA /* Pods_ParseFotografUygulamasiTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDCD2CCCD44D00F3FCCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA4A5D6613FA624A89266C4E /* Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		80F5FEC03AAF9E4818FF8C24 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				072D1665BA6E0BAC1D11E203 /* Pods_ParseFotografUygulamasi.framework */,
+				DA651FCFD8591648EF601149 /* Pods_ParseFotografUygulamasi_ParseFotografUygulamasiUITests.framework */,
+				BBAE4525C0FBDDAA45AFE295 /* Pods_ParseFotografUygulamasiTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F4C9CDA72CCCD44B00F3FCCF = {
+			isa = PBXGroup;
+			children = (
+				F4C9CDB22CCCD44B00F3FCCF /* ParseFotografUygulamasi */,
+				F4C9CDC92CCCD44D00F3FCCF /* ParseFotografUygulamasiTests */,
+				F4C9CDD32CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests */,
+				F4C9CDB12CCCD44B00F3FCCF /* Products */,
+				F806FADA1832B4F035EC7B0E /* Pods */,
+				80F5FEC03AAF9E4818FF8C24 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F4C9CDB12CCCD44B00F3FCCF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4C9CDB02CCCD44B00F3FCCF /* ParseFotografUygulamasi.app */,
+				F4C9CDC62CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.xctest */,
+				F4C9CDD02CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F4C9CDB22CCCD44B00F3FCCF /* ParseFotografUygulamasi */ = {
+			isa = PBXGroup;
+			children = (
+				F4C9CDB32CCCD44B00F3FCCF /* AppDelegate.swift */,
+				F4C9CDB52CCCD44B00F3FCCF /* SceneDelegate.swift */,
+				F4C9CDB72CCCD44B00F3FCCF /* ViewController.swift */,
+				F475ACD22CCCE13A00F89BE4 /* FeedViewController.swift */,
+				F475ACD42CCCE14400F89BE4 /* UploadViewController.swift */,
+				F43AE3E32CCCF0D3001A8049 /* SettingsViewController.swift */,
+				F40F7D0F2CCE2952001917E4 /* FeedTableViewCell.swift */,
+				F40F7D112CCE2A72001917E4 /* Post.swift */,
+				F4C9CDB92CCCD44B00F3FCCF /* Main.storyboard */,
+				F4C9CDBC2CCCD44D00F3FCCF /* Assets.xcassets */,
+				F4C9CDBE2CCCD44D00F3FCCF /* LaunchScreen.storyboard */,
+				F4C9CDC12CCCD44D00F3FCCF /* Info.plist */,
+			);
+			path = ParseFotografUygulamasi;
+			sourceTree = "<group>";
+		};
+		F4C9CDC92CCCD44D00F3FCCF /* ParseFotografUygulamasiTests */ = {
+			isa = PBXGroup;
+			children = (
+				F4C9CDCA2CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.swift */,
+			);
+			path = ParseFotografUygulamasiTests;
+			sourceTree = "<group>";
+		};
+		F4C9CDD32CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F4C9CDD42CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.swift */,
+				F4C9CDD62CCCD44D00F3FCCF /* ParseFotografUygulamasiUITestsLaunchTests.swift */,
+			);
+			path = ParseFotografUygulamasiUITests;
+			sourceTree = "<group>";
+		};
+		F806FADA1832B4F035EC7B0E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6986D293B986166A2ED3DCBB /* Pods-ParseFotografUygulamasi.debug.xcconfig */,
+				0E92C9CB2241993BFEA0F258 /* Pods-ParseFotografUygulamasi.release.xcconfig */,
+				5B7EBA0F053D95EC6D747683 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.debug.xcconfig */,
+				B543698FB01D5F1F7A5D7855 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.release.xcconfig */,
+				F302E6C42E52574BDD72F131 /* Pods-ParseFotografUygulamasiTests.debug.xcconfig */,
+				28D6EF1E3BF48FFF8428D347 /* Pods-ParseFotografUygulamasiTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4C9CDAF2CCCD44B00F3FCCF /* ParseFotografUygulamasi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4C9CDDA2CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasi" */;
+			buildPhases = (
+				65E63EF0E66A411F90AE6C55 /* [CP] Check Pods Manifest.lock */,
+				F4C9CDAC2CCCD44B00F3FCCF /* Sources */,
+				F4C9CDAD2CCCD44B00F3FCCF /* Frameworks */,
+				F4C9CDAE2CCCD44B00F3FCCF /* Resources */,
+				0BF840C3C49B396827A61C69 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParseFotografUygulamasi;
+			productName = ParseFotografUygulamasi;
+			productReference = F4C9CDB02CCCD44B00F3FCCF /* ParseFotografUygulamasi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F4C9CDC52CCCD44D00F3FCCF /* ParseFotografUygulamasiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4C9CDDD2CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasiTests" */;
+			buildPhases = (
+				3648EF10B5C4247194813681 /* [CP] Check Pods Manifest.lock */,
+				F4C9CDC22CCCD44D00F3FCCF /* Sources */,
+				F4C9CDC32CCCD44D00F3FCCF /* Frameworks */,
+				F4C9CDC42CCCD44D00F3FCCF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4C9CDC82CCCD44D00F3FCCF /* PBXTargetDependency */,
+			);
+			name = ParseFotografUygulamasiTests;
+			productName = ParseFotografUygulamasiTests;
+			productReference = F4C9CDC62CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F4C9CDCF2CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4C9CDE02CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasiUITests" */;
+			buildPhases = (
+				41CF0E66FA82A6D07042AB8B /* [CP] Check Pods Manifest.lock */,
+				F4C9CDCC2CCCD44D00F3FCCF /* Sources */,
+				F4C9CDCD2CCCD44D00F3FCCF /* Frameworks */,
+				F4C9CDCE2CCCD44D00F3FCCF /* Resources */,
+				86D39BFCED06EE0794660983 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4C9CDD22CCCD44D00F3FCCF /* PBXTargetDependency */,
+			);
+			name = ParseFotografUygulamasiUITests;
+			productName = ParseFotografUygulamasiUITests;
+			productReference = F4C9CDD02CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4C9CDA82CCCD44B00F3FCCF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F4C9CDAF2CCCD44B00F3FCCF = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F4C9CDC52CCCD44D00F3FCCF = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F4C9CDAF2CCCD44B00F3FCCF;
+					};
+					F4C9CDCF2CCCD44D00F3FCCF = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F4C9CDAF2CCCD44B00F3FCCF;
+					};
+				};
+			};
+			buildConfigurationList = F4C9CDAB2CCCD44B00F3FCCF /* Build configuration list for PBXProject "ParseFotografUygulamasi" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F4C9CDA72CCCD44B00F3FCCF;
+			productRefGroup = F4C9CDB12CCCD44B00F3FCCF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4C9CDAF2CCCD44B00F3FCCF /* ParseFotografUygulamasi */,
+				F4C9CDC52CCCD44D00F3FCCF /* ParseFotografUygulamasiTests */,
+				F4C9CDCF2CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4C9CDAE2CCCD44B00F3FCCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C9CDBD2CCCD44D00F3FCCF /* Assets.xcassets in Resources */,
+				F4C9CDC02CCCD44D00F3FCCF /* Base in Resources */,
+				F4C9CDBB2CCCD44B00F3FCCF /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDC42CCCD44D00F3FCCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDCE2CCCD44D00F3FCCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0BF840C3C49B396827A61C69 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi/Pods-ParseFotografUygulamasi-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi/Pods-ParseFotografUygulamasi-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi/Pods-ParseFotografUygulamasi-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3648EF10B5C4247194813681 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ParseFotografUygulamasiTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		41CF0E66FA82A6D07042AB8B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		65E63EF0E66A411F90AE6C55 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ParseFotografUygulamasi-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		86D39BFCED06EE0794660983 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests/Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4C9CDAC2CCCD44B00F3FCCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C9CDB82CCCD44B00F3FCCF /* ViewController.swift in Sources */,
+				F475ACD52CCCE14400F89BE4 /* UploadViewController.swift in Sources */,
+				F40F7D102CCE2952001917E4 /* FeedTableViewCell.swift in Sources */,
+				F40F7D122CCE2A72001917E4 /* Post.swift in Sources */,
+				F4C9CDB42CCCD44B00F3FCCF /* AppDelegate.swift in Sources */,
+				F475ACD32CCCE13A00F89BE4 /* FeedViewController.swift in Sources */,
+				F4C9CDB62CCCD44B00F3FCCF /* SceneDelegate.swift in Sources */,
+				F43AE3E42CCCF0D3001A8049 /* SettingsViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDC22CCCD44D00F3FCCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C9CDCB2CCCD44D00F3FCCF /* ParseFotografUygulamasiTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C9CDCC2CCCD44D00F3FCCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C9CDD52CCCD44D00F3FCCF /* ParseFotografUygulamasiUITests.swift in Sources */,
+				F4C9CDD72CCCD44D00F3FCCF /* ParseFotografUygulamasiUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F4C9CDC82CCCD44D00F3FCCF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4C9CDAF2CCCD44B00F3FCCF /* ParseFotografUygulamasi */;
+			targetProxy = F4C9CDC72CCCD44D00F3FCCF /* PBXContainerItemProxy */;
+		};
+		F4C9CDD22CCCD44D00F3FCCF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4C9CDAF2CCCD44B00F3FCCF /* ParseFotografUygulamasi */;
+			targetProxy = F4C9CDD12CCCD44D00F3FCCF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F4C9CDB92CCCD44B00F3FCCF /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F4C9CDBA2CCCD44B00F3FCCF /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		F4C9CDBE2CCCD44D00F3FCCF /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F4C9CDBF2CCCD44D00F3FCCF /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F4C9CDD82CCCD44D00F3FCCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F4C9CDD92CCCD44D00F3FCCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F4C9CDDB2CCCD44D00F3FCCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6986D293B986166A2ED3DCBB /* Pods-ParseFotografUygulamasi.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ParseFotografUygulamasi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4C9CDDC2CCCD44D00F3FCCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0E92C9CB2241993BFEA0F258 /* Pods-ParseFotografUygulamasi.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ParseFotografUygulamasi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F4C9CDDE2CCCD44D00F3FCCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F302E6C42E52574BDD72F131 /* Pods-ParseFotografUygulamasiTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParseFotografUygulamasi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ParseFotografUygulamasi";
+			};
+			name = Debug;
+		};
+		F4C9CDDF2CCCD44D00F3FCCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 28D6EF1E3BF48FFF8428D347 /* Pods-ParseFotografUygulamasiTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParseFotografUygulamasi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ParseFotografUygulamasi";
+			};
+			name = Release;
+		};
+		F4C9CDE12CCCD44D00F3FCCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B7EBA0F053D95EC6D747683 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ParseFotografUygulamasi;
+			};
+			name = Debug;
+		};
+		F4C9CDE22CCCD44D00F3FCCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B543698FB01D5F1F7A5D7855 /* Pods-ParseFotografUygulamasi-ParseFotografUygulamasiUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y264JXDRRL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haticekar.ParseFotografUygulamasiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ParseFotografUygulamasi;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F4C9CDAB2CCCD44B00F3FCCF /* Build configuration list for PBXProject "ParseFotografUygulamasi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4C9CDD82CCCD44D00F3FCCF /* Debug */,
+				F4C9CDD92CCCD44D00F3FCCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4C9CDDA2CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4C9CDDB2CCCD44D00F3FCCF /* Debug */,
+				F4C9CDDC2CCCD44D00F3FCCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4C9CDDD2CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4C9CDDE2CCCD44D00F3FCCF /* Debug */,
+				F4C9CDDF2CCCD44D00F3FCCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4C9CDE02CCCD44D00F3FCCF /* Build configuration list for PBXNativeTarget "ParseFotografUygulamasiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4C9CDE12CCCD44D00F3FCCF /* Debug */,
+				F4C9CDE22CCCD44D00F3FCCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F4C9CDA82CCCD44B00F3FCCF /* Project object */;
+}

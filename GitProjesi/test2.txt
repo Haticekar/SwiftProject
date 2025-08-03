@@ -1,0 +1,3 @@
+Test2 Dosyasını oluşturduk ve ilk defa çalıştırıyoruz.
+
+Test2 dosyamızı test branch içerisinde değiştiriyorum 

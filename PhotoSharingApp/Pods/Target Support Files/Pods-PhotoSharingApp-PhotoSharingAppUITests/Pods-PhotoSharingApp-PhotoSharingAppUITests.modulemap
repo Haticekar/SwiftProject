@@ -1,0 +1,6 @@
+framework module Pods_PhotoSharingApp_PhotoSharingAppUITests {
+  umbrella header "Pods-PhotoSharingApp-PhotoSharingAppUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_ParseFotografUygulamasiTests {
+  umbrella header "Pods-ParseFotografUygulamasiTests-umbrella.h"
+
+  export *
+  module * { export * }
+}
